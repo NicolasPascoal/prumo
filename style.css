@@ -188,6 +188,7 @@ h1.headline { font-size: clamp(38px, 5.2vw, 60px); letter-spacing: -0.025em; mar
 }
 @keyframes scan { 0% { top: -40px; } 60%, 100% { top: 105%; } }
 .seta { font-size: 11px; color: var(--accent); writing-mode: horizontal-tb; white-space: nowrap; }
+.seta-ponta svg { vertical-align: -2px; }
 
 .janela {
   background: var(--panel);
